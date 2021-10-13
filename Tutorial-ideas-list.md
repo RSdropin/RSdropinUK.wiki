@@ -8,4 +8,5 @@
 - Static websites using Github (incl. local Jekyll)
 - Text editors and development environments
 - What language should I learn?
+- Github actions
 
