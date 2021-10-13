@@ -1,0 +1,11 @@
+- Git basics
+- Advanced git
+- Github 
+- Jupyter Notebooks
+- Terminal
+- Anaconda vs pip: The Showdown
+- Markup languages
+- Static websites using Github (incl. local Jekyll)
+- Text editors and development environments
+- What language should I learn?
+
