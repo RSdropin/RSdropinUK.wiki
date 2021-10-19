@@ -6,7 +6,7 @@
 | Wednesday 27th October 2021    | Lucy (until 2pm),          |                       |                    |
 | Wednesday 10th November 2021   | Jeremy, Lucy   |                       |                    |
 | Wednesday 24th November 2021   | TBC   |                       |                    |
-| Wednesday 8th December 2021    | TBC   |                       |                    |
+| Wednesday 8th December 2021    | Mark   |                       |                    |
 | Wednesday 22nd December 2021   | TBC   |                       |                    |
 | Wednesday 12th January 2022    | TBC   |                       |                    |
 | Wednesday 26th January 2022    | TBC   |                       |                    |
