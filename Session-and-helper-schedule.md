@@ -3,7 +3,7 @@
 |--------------------------------|----------------|-----------------------|--------------------|
 | Wednesday 29th September 2021  | Lucy, Jeremy   |                       | _initial session_  |
 | Wednesday 13th October 2021    | Lucy, Jeremy   | Walkthrough: Absolute beginners guide to software version control  |    |
-| Wednesday 27th October 2021    | Lucy (until 2pm),          |                       |                    |
+| Wednesday 27th October 2021    | Anastasis, Lucy (until 2pm)          |                       |                    |
 | Wednesday 10th November 2021   | Jeremy, Lucy   |                       |                    |
 | Wednesday 24th November 2021   | TBC   |                       |                    |
 | Wednesday 8th December 2021    | Mark   |                       |                    |
