@@ -1,11 +1,11 @@
-- Git basics
+- Git basics - DONE (13/10/21)
 - Advanced git
-- Github 
+- Github - PLANNED (10/11/21)
 - Jupyter Notebooks
 - Terminal
 - Anaconda vs pip: The Showdown
 - Markup languages
-- Static websites using Github (incl. local Jekyll)
+- Static websites using Github (incl. local Jekyll) - DONE (27/10/21)
 - Text editors and development environments
 - What language should I learn?
 - Github actions
