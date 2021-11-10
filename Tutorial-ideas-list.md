@@ -9,4 +9,6 @@
 - Text editors and development environments
 - What language should I learn?
 - Github actions
-
+- Virtual machines
+- Docker
+- R/Shiny
