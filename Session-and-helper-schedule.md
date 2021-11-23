@@ -7,7 +7,7 @@
 | Wednesday 10th November 2021   | Jeremy, Lucy   |   Walkthrough: Absolute beginners guide to Github             |                    |
 | Wednesday 24th November 2021   | Lucy, Jeremy (after 2pm)   |  Walkthrough: Absolute beginners guide to Github Actions                     |                    |
 | Wednesday 8th December 2021    | Mark   |                       |                    |
-| Wednesday 22nd December 2021   | TBC   |                       |                    |
+| Wednesday 22nd December 2021   | Jeremy   |                       |                    |
 | Wednesday 12th January 2022    | TBC   |                       |                    |
 | Wednesday 26th January 2022    | TBC   |                       |                    |
 | Wednesday 9th February 2022    | TBC   |                       |                    |
